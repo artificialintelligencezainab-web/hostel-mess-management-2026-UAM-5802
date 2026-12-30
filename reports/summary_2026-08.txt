@@ -1,0 +1,7 @@
+HOSTEL MESS SUMMARY REPORT (2026-08)
+---------------------------------------------
+Total Student Meals Served : 0
+Total Guest Meals Served   : 0
+Total Leave Entries        : 0
+Estimated Gross Revenue    : 0.00
+Wastage Tip: Compare prepared batches against (Meals + Guests) daily.

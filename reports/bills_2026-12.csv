@@ -1,0 +1,5 @@
+Month,StudentID,Name,Meals,GuestMeals,LeaveDays,HolidayOverlap,RebateDays,MealCost,GuestCost,Rebate,LateFee,TotalBill
+2026-12,100,Zainab Ihsan,0,0,0,0,0,0.00,0.00,0.00,0.00,0.00
+2026-12,101,Zainab,3,0,0,0,0,390.00,0.00,0.00,0.00,390.00
+2026-12,102,Ayesha,2,1,0,0,0,240.00,220.00,0.00,0.00,460.00
+2026-12,103,Hina,2,1,0,0,0,240.00,220.00,0.00,0.00,460.00

@@ -1,0 +1,9 @@
+*.o
+*.exe
+mess_app
+#backups/*.csv
+#reports/*.txt
+#reports/*.csv
+#students.csv
+#attendance.csv
+#audit_log.txt

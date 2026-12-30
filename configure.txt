@@ -1,0 +1,8 @@
+breakfast_rate=60
+lunch_rate=150
+dinner_rate=180
+guest_meal_rate=220
+daily_rebate=100
+late_fee_per_day=50
+grace_days=5
+holiday_dates=2026-03-23,2026-05-01
